@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chetak Industries - Contact & Enquiry</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2 family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ==========================================================================
+   1. RESET & BASE STYLES
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #faf9f6;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 90px;
+}
+
+/* ==========================================================================
+   2. SECTION 1: INTRO HEADER
+   ========================================================================== */
+.contact-intro {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.subheading {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #c49a45;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #1a2530;
+  margin-bottom: 2rem;
+}
+
+.highlight {
+  color: #b58d3d;
+}
+
+.description {
+  font-size: 1.25rem;
+  line-height: 1.7;
+  color: #6a737d;
+  max-width: 720px;
+  margin: 0 auto 3.5rem auto;
+}
+
+.description-link {
+  color: #b58d3d;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px dashed #b58d3d;
+  transition: all 0.3s ease;
+}
+
+.description-link:hover {
+  color: #1a2530;
+  border-bottom: 1px solid #1a2530;
+}
+
+.divider {
+  width: 120px;
+  height: 4px;
+  background-color: #d4af37;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   3. SECTION 2: INFO CARDS GRID
+   ========================================================================== */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.info-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.015);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.icon-wrapper {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.icon-dark {
+  background-color: #1a2530;
+  color: #c49a45;
+}
+
+.icon-light {
+  background-color: #f7f2e7;
+  color: #b58d3d;
+}
+
+.icon-wrapper svg {
+  font-size: 1.3rem;
+}
+
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #1a2530;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.card-subtitle {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #c49a45;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555c66;
+}
+
+.card-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #f0f2f5;
+  margin: 20px 0;
+}
+
+.registered-addr {
+  font-size: 0.85rem;
+  color: #8c96a3;
+  line-height: 1.5;
+}
+
+.contact-list {
+  list-style: none;
+  width: 100%;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  color: #555c66;
+}
+
+.contact-item i {
+  color: #1a2530;
+  font-size: 0.9rem;
+  width: 16px;
+}
+
+.contact-item a {
+  color: #555c66;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-item a:hover {
+  color: #b58d3d;
+}
+
+/* ==========================================================================
+   4. SECTION 3: ENQUIRY / MESSAGE FORM
+   ========================================================================== */
+.enquiry-section {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.enquiry-info {
+  text-align: left;
+}
+
+.enquiry-tag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #c49a45;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.enquiry-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #1a2530;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.enquiry-desc {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #6a737d;
+  margin-bottom: 2.5rem;
+}
+
+.quote-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
+  border-left: 4px solid #e1d3b7;
+  max-width: 400px;
+}
+
+.quote-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: #b58d3d;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.quote-author {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #8c96a3;
+  text-transform: uppercase;
+}
+
+.form-container {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 50px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.015);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.form-group label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #b58d3d;
+  text-transform: uppercase;
+}
+
+.form-group input, 
+.form-group textarea {
+  width: 100%;
+  padding: 16px 20px;
+  border: 1px solid #e8ebee;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #1a2530;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input::placeholder, 
+.form-group textarea::placeholder {
+  color: #a3aebc;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+  border-color: #b58d3d;
+  box-shadow: 0 0 0 3px rgba(181, 141, 61, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.btn-submit {
+  background-color: #1a2530;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 16px 40px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  width: fit-content;
+  margin-top: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+  background-color: #b58d3d;
+}
+
+/* ==========================================================================
+   5. SECTION 4: VISIT STUDIO BANNER
+   ========================================================================== */
+.studio-banner {
+  min-height: 420px;
+  border-radius: 32px;
+  position: relative;
+  background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80');
+  background-size: cover;
+  background-position: center;
+  padding: 50px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.studio-banner::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to right, rgba(20, 27, 35, 0.92), rgba(20, 27, 35, 0.65));
+  z-index: 1;
+}
+
+.banner-row {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 100%;
+}
+
+.banner-row.top {
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.studio-left {
+  max-width: 500px;
+  text-align: left;
+}
+
+.studio-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #c49a45;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.studio-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #ffffff;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.contact-glass-card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: fit-content;
+}
+
+.avatar-circle {
+  width: 44px;
+  height: 44px;
+  background-color: #b58d3d;
+  color: #141b23;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.contact-info-text {
+  text-align: left;
+}
+
+.contact-info-text .label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #c49a45;
+  text-transform: uppercase;
+  display: block;
+}
+
+.contact-info-text .name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.studio-right {
+  max-width: 380px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.studio-desc {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.btn-maps {
+  background-color: #b58d3d;
+  color: #141b23;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 16px 32px;
+  border-radius: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-maps:hover {
+  background-color: #d4af37;
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   6. SECTION 5: ISO CERTIFICATION BADGE
+   ========================================================================== */
+.iso-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: -20px 0;
+}
+
+.iso-badge {
+  background-color: #fffdf9;
+  border: 1px solid #f2ebda;
+  border-radius: 50px;
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 600px;
+  width: fit-content;
+  box-shadow: 0 4px 15px rgba(181, 141, 61, 0.03);
+}
+
+.iso-star-icon {
+  color: #c49a45;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.iso-text-main {
+  flex: 1;
+}
+
+.iso-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a2530;
+}
+
+.iso-subtitle {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #8c96a3;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.iso-cert-no {
+  border-left: 1px solid #ebdcb9;
+  padding-left: 24px;
+  text-align: left;
+}
+
+.cert-label {
+  font-size: 0.75rem;
+  color: #a3aebc;
+  display: block;
+}
+
+.cert-value {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #b58d3d;
+  letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   7. RESPONSIVE DESIGN (MEDIA QUERIES)
+   ========================================================================== */
+@media (max-width: 992px) {
+  .heading { font-size: 3.5rem; }
+  .info-grid { grid-template-columns: repeat(2, 1fr); }
+  .enquiry-section { grid-template-columns: 1fr; gap: 40px; }
+  .studio-banner { padding: 40px; }
+}
+
+@media (max-width: 768px) {
+  .page-wrapper { gap: 60px; padding: 50px 15px; }
+  .heading { font-size: 2.8rem; }
+  .info-grid { grid-template-columns: 1fr; gap: 20px; }
+  
+  .iso-badge {
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 24px;
+    text-align: center;
+    gap: 16px;
+  }
+  .iso-cert-no {
+    border-left: none;
+    border-top: 1px solid #ebdcb9;
+    padding-left: 0;
+    padding-top: 16px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .banner-row, .banner-row.top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 0;
+  }
+  .studio-right { text-align: left; align-items: flex-start; width: 100%; }
+  .btn-maps { width: 100%; justify-content: center; }
+}
+
+@media (max-width: 600px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .full-width { grid-column: span 1; }
+  .form-container { padding: 30px 20px; }
+  .enquiry-title { font-size: 2.2rem; }
+}
+  </style>
+</head>
+<body>
+    <div id="header"></div>
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => document.getElementById('header').innerHTML = data);
+</script>
+
+  <div class="page-wrapper">
+    
+    <section class="contact-intro">
+      <span class="subheading">GET IN TOUCH</span>
+      <h1 class="heading">
+        Let's Build Your <br>
+        <span class="highlight">Vision Together</span>
+      </h1>
+      <p class="description">
+        Whether it's heavy industrial fabrication or luxury gold PVD interiors, 
+        <a href="#" class="description-link">Chetak Industries</a> is ready to bring your dream spaces to reality.
+      </p>
+      <div class="divider"></div>
+    </section>
+
+    <section class="info-grid">
+      <div class="info-card">
+        <div class="icon-wrapper icon-dark">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 576 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M565.51 412.3L309.51 18.3c-9.2-12.4-27.8-12.4-37 0L10.49 412.3c-5.9 7.9-5.3 19 1.4 26.2 6.7 7.2 17.3 9.1 26.1 4.7L288 318.4l249.9 124.9c8.8 4.4 19.4 2.5 26.1-4.7 6.8-7.2 7.4-18.3 1.51-26.3zM288 256c-17.7 0-32-14.3-32-32s14.3-32 32-32 32 14.3 32 32-14.3 32-32 32z"></path><path d="M528 464H48c-26.5 0-48 21.5-48 48h576c0-26.5-21.5-48-48-48z"></path></svg>
+        </div>
+        <h2 class="card-title">Head Office</h2>
+        <span class="card-subtitle">Narmadapuram</span>
+        <p class="card-text">
+          Shree Ramji Baba Samadhi Road,<br>
+          Ambedkar Chauraha, Old Private Bus Station,<br>
+          Narmadapuram (M.P.) - 461001.
+        </p>
+        <div class="card-divider"></div>
+        <p class="registered-addr">
+          <strong>Registered Address (ISO):</strong><br>
+          105, Infront of BPCL Petrol Pump
+        </p>
+      </div>
+
+      <div class="info-card">
+        <div class="icon-wrapper icon-light">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M184 48H40c-22.1 0-40 17.9-40 40v336c0 22.1 17.9 40 40 40h144c22.1 0 40-17.9 40-40V88c0-22.1-17.9-40-40-40zm-16 352H56v-48h112v48zm0-80H56v-48h112v48zm0-80H56v-48h112v48zm0-80H56V96h112v48zm224 80H248c-13.3 0-24 10.7-24 24v200c0 13.3 10.7 24 24 24h160c13.3 0 24-10.7 24-24V264c0-13.3-10.7-24-24-24zm-16 192H264v-48h112v48zm0-80H264v-48h112v48z"></path></svg>
+        </div>
+        <h2 class="card-title">Branch Office</h2>
+        <span class="card-subtitle">Bhopal</span>
+        <p class="card-text">
+          Bhel Sangam Colony,<br>
+          Beside Bank of Baroda,<br>
+          Bagmugaliya, Bhopal (M.P.).
+        </p>
+      </div>
+
+      <div class="info-card">
+        <div class="icon-wrapper icon-dark">
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M256 32C141.31 32 48 125.31 48 240v128c0 26.51 21.49 48 48 48h48V224H96c0-88.37 71.63-160 160-160s160 71.63 160 160h-48v192h56.51c20.3 0 38.33-12.76 45.14-31.95L464 361.34V240C464 125.31 370.69 32 256 32zm-96 240h-32v96h32zm240 0h-32v96h32z"></path></svg>
+        </div>
+        <h2 class="card-title">Direct Contact</h2>
+        <span class="card-subtitle">24/7 Support</span>
+        <ul class="contact-list">
+          <li class="contact-item"><i class="fa-solid fa-phone-flip"></i><a href="tel:+919827344919">+91 98273 44919</a></li>
+          <li class="contact-item"><i class="fa-solid fa-phone-flip"></i><a href="tel:+919111733996">+91 91117 33996</a></li>
+          <li class="contact-item"><i class="fa-solid fa-phone-flip"></i><a href="tel:+918435457939">+91 84354 57939</a></li>
+          <div class="card-divider" style="margin: 15px 0;"></div>
+          <li class="contact-item"><i class="fa-solid fa-envelope"></i><a href="mailto:siddme07@yahoo.com">siddme07@yahoo.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+   
+
+    <section class="enquiry-section">
+      <div class="enquiry-info">
+        <span class="enquiry-tag">ENQUIRY</span>
+        <h2 class="enquiry-title">Send us a Message</h2>
+        <p class="enquiry-desc">
+          Interested in our fabrication services or have a custom PVD project in mind? Fill out the form, and our technical team will get back to you within 24 hours.
+        </p>
+        <div class="quote-box">
+          <p class="quote-text">"Quality is not an act, it is a necessity."</p>
+          <span class="quote-author">- Chetak Industries</span>
+        </div>
+      </div>
+
+      <div class="form-container">
+        <form action="#" method="POST">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="Enter your email address" required>
+            </div>
+            <div class="form-group full-width">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="Enter your mobile number" required>
+            </div>
+            <div class="form-group full-width">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="What is this regarding?">
+            </div>
+            <div class="form-group full-width">
+              <label for="message">Your Message</label>
+              <textarea id="message" placeholder="Tell us about your project requirements..." required></textarea>
+            </div>
+            <div class="full-width">
+              <button type="submit" class="btn-submit">Send Enquiry</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="studio-banner">
+      <div class="banner-row top">
+        <div class="studio-left">
+          <span class="studio-tag">VISIT OUR STUDIO</span>
+          <h2 class="studio-title">Crafting Spaces<br>Since 1958</h2>
+        </div>
+        <div class="studio-right">
+          <p class="studio-desc">
+            Experience our craftsmanship firsthand. Visit our facility in Narmadapuram.
+          </p>
+        </div>
+      </div>
+
+      <div class="banner-row bottom">
+        <div class="contact-glass-card">
+          <div class="avatar-circle">RP</div>
+          <div class="contact-info-text">
+            <span class="label">KEY CONTACT</span>
+            <span class="name">Mr. Rishi Patil</span>
+          </div>
+        </div>
+        <a href="https://maps.google.com" target="_blank" class="btn-maps">
+          Locate on Google Maps &nbsp;<i class="fa-solid fa-location-arrow"></i>
+        </a>
+      </div>
+    </section>
+     <section class="iso-container">
+      <div class="iso-badge">
+        <div class="iso-star-icon">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <div class="iso-text-main">
+          <h3 class="iso-title">ISO 9001:2015 Certified</h3>
+          <p class="iso-subtitle">QCS & GACB ACCREDITED | SINCE 1958</p>
+        </div>
+        <div class="iso-cert-no">
+          <span class="cert-label">Certificate No:</span>
+          <span class="cert-value">QCS-2024-MCIS-0451</span>
+        </div>
+      </div>
+    </section>
+    <div id="footer"></div>
+<script>
+fetch('footer.html')
+  .then(response => response.text())
+  .then(data => document.getElementById('footer').innerHTML = data);
+</script>
+
+  </div>
+
+</body>
+</html>

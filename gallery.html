@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio Section</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base Reset & Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+        }
+
+        /* Hero / Header Section */
+        .portfolio-hero {
+            background-color: #222831;
+            color: #ffffff;
+            text-align: center;
+            padding: 180px 24px;
+        }
+
+        .hero-container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .subtitle {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: #a0aec0;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .main-heading {
+            font-family: 'Playfair Display', serif;
+            font-size: 44px;
+            font-weight: 400;
+            line-height: 1.2;
+            letter-spacing: 0.02em;
+            margin-bottom: 24px;
+        }
+
+        .main-heading span {
+            color: #bfa15f; /* Elegant Gold Tone */
+        }
+
+        .description {
+            font-size: 15px;
+            color: #d1d5db;
+            font-weight: 300;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Filter Section */
+        .filter-section {
+            padding: 48px 24px;
+            background-color: #ffffff;
+        }
+
+        .filter-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .filter-btn {
+            background: none;
+            border: 1px solid #e2e8f0;
+            padding: 12px 24px;
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #718096;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: #bfa15f;
+            color: #bfa15f;
+        }
+
+        /* WhatsApp Floating Widget */
+        .whatsapp-widget {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 9999;
+            text-decoration: none;
+        }
+
+        .chat-label {
+            background-color: #ffffff;
+            color: #2d3748;
+            font-size: 12px;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        .whatsapp-icon-btn {
+            background-color: #25D366;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            transition: background-color 0.3s ease;
+        }
+
+        .whatsapp-icon-btn:hover {
+            background-color: #20ba5a;
+        }
+
+        .whatsapp-icon-btn svg {
+            width: 26px;
+            height: 26px;
+            fill: #ffffff;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 768px) {
+            .main-heading {
+                font-size: 32px;
+            }
+            .portfolio-hero {
+                padding: 60px 20px;
+            }
+            .filter-btn {
+                padding: 10px 20px;
+                font-size: 11px;
+            }
+        }
+        /* Reset and Base Styles */
+.portfolio-grid{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+}
+
+.grid-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#f7f4eb;
+    border-radius:16px;
+    min-height:250px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:25px;
+    position:relative;
+    overflow:hidden;
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card-content h2{
+    font-family:'Playfair Display',serif;
+    font-size:2rem;
+    color:#2b2b2b;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    font-size:11px;
+    letter-spacing:2px;
+    color:#666;
+}
+
+.card-content h2 a{
+    text-decoration:none;
+    color:#2b2b2b;
+}
+
+.card-content h2 a::after{
+    content:"";
+    position:absolute;
+    inset:0;
+}
+    </style>
+</head>
+<body>
+  <div id="header"></div>
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => document.getElementById('header').innerHTML = data);
+</script>
+<header class="portfolio-hero">
+        <div class="hero-container">
+            <p class="subtitle">Our Portfolio</p>
+            <h1 class="main-heading">A Showcase of <span>Excellence</span></h1>
+            <p class="description">
+                Explore our diverse range of projects, from heavy industrial fabrication to the 
+                intricate elegance of PVD luxury furniture. Every piece tells a story of precision and 
+                durability.
+            </p>
+        </div>
+    </header>
+
+    <section class="filter-section">
+        <div class="filter-container">
+            <button class="filter-btn">Heavy Fabrication</button>
+            <button class="filter-btn">Luxury Interiors</button>
+            <button class="filter-btn">Fenestration</button>
+            <button class="filter-btn">Smart Automation</button>
+        </div>
+    </section>
+
+    <a href="https://wa.me/your-number-here" target="_blank" rel="noopener noreferrer" class="whatsapp-widget">
+        <span class="chat-label">Chat Now</span>
+        <div class="whatsapp-icon-btn">
+            <svg viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397 0 11.948 0c3.179.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.239 3.481 8.415 0 6.55-5.337 11.9-11.89 11.9-2.007-.001-3.98-.51-5.732-1.479L0 24zm6.59-4.846c1.666.988 3.311 1.564 5.3 1.565 5.505 0 9.98-4.481 9.98-9.98s-4.475-9.98-9.98-9.98C6.48 1.758 2 6.239 2 11.739c0 2.074.57 4.056 1.65 5.79l-1.004 3.664 3.765-.989zM15.827 13.1c-.244-.122-1.442-.712-1.666-.794-.224-.082-.388-.122-.551.122-.163.245-.632.795-.775.958-.143.163-.286.183-.53.061-.244-.122-1.03-.38-1.962-1.212-.725-.647-1.215-1.446-1.357-1.69-.143-.245-.015-.377.107-.499.11-.11.244-.286.367-.428.122-.143.163-.245.245-.408.082-.163.041-.306-.02-.428-.062-.122-.551-1.328-.755-1.818-.198-.479-.4-.414-.551-.422-.143-.007-.306-.008-.469-.008-.163 0-.428.061-.652.306-.224.245-.856.837-.856 2.04 0 1.203.877 2.366.999 2.53.123.163 1.725 2.634 4.179 3.692.583.252 1.039.403 1.394.516.586.186 1.119.16 1.541.097.471-.071 1.442-.591 1.646-1.162.204-.571.204-1.061.143-1.162-.062-.101-.225-.163-.469-.285z"/>
+            </svg>
+        </div>
+    </a>
+    <section class="portfolio-grid">
+    <div class="grid-container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <div class="card-content">
+                <h2><a href="#railings">Railings</a></h2>
+                <p>ELEVATING DESIGN, ENSURING SAFETY</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <div class="card-content">
+                <h2><a href="#windows">Windows</a></h2>
+                <p>ELEVATING DESIGN, ENSURING SAFETY</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <div class="card-content">
+                <h2><a href="#shutters">Shutters</a></h2>
+                <p>ELEVATING DESIGN, ENSURING SAFETY</p>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <div class="card-content">
+                <h2><a href="#staircase">Staircase Railings</a></h2>
+                <p>ELEVATING DESIGN, ENSURING SAFETY</p>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card">
+            <div class="card-content">
+                <h2><a href="#dining">Dining Tables</a></h2>
+                <p>ELEVATING DESIGN, ENSURING QUALITY</p>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card">
+            <div class="card-content">
+                <h2><a href="#others">Others</a></h2>
+                <p>ELEVATING DESIGN, ENSURING SAFETY</p>
+            </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="card">
+            <div class="card-content">
+                <h2><a href="#samples">Samples</a></h2>
+                <p>ELEVATING DESIGN, ENSURING SAFETY</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<div id="footer"></div>
+<script>
+fetch('footer.html')
+  .then(response => response.text())
+  .then(data => document.getElementById('footer').innerHTML = data);
+</script>
+
+</body>
+</html>

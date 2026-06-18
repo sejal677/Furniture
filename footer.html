@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chetak Industries Footer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 40px 20px;
+}
+
+/* --- Footer Container --- */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    top: 100px;
+}
+
+/* --- Bento Grid Layout --- */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(220px, auto);
+    gap: 20px;
+}
+
+/* Base Card Styling */
+.card {
+    border-radius: 20px;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* --- Card 1: CTA Block --- */
+.cta-card {
+    grid-column: span 2;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-image: radial-gradient(circle at 85% 50%, #1a1a1a 0%, transparent 60%);
+}
+
+.cta-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3rem;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.cta-content p {
+    color: #8a8a8a;
+    font-size: 0.95rem;
+    max-width: 400px;
+    line-height: 1.5;
+}
+
+.cta-link {
+    display: inline-block;
+    color: #c49a45;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    transition: color 0.3s;
+}
+
+.cta-link:hover {
+    color: #e5b858;
+}
+
+.arrow-circle {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #c49a45;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0b0b0b;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.cta-card:hover .arrow-circle {
+    transform: scale(1.1) rotate(45deg);
+}
+
+/* --- Card 2: Info & Map Block --- */
+.info-card {
+    grid-row: span 2;
+    background-color: #ffffff;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.02);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.logo-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #4f772d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #333;
+    background-color: #f4f7f1;
+}
+
+.info-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: #111;
+    margin-bottom: 8px;
+}
+
+.info-section p {
+    color: #777;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.phone-numbers {
+    letter-spacing: 0.5px;
+}
+
+.map-box {
+    width: 100%;
+    height: 140px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: auto;
+    border: 1px solid #eee;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* --- Card 3: Socialize (Instagram Gradient) --- */
+.social-card {
+    background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-card span {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+.instagram-icon-btn {
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 1.3rem;
+    text-decoration: none;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.social-card:hover .instagram-icon-btn {
+    background: rgba(255, 255, 255, 0.35);
+    transform: scale(1.1);
+}
+
+/* --- Card 4: Navigation Links --- */
+.nav-card {
+    background-color: #1e2530;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    width: 100%;
+}
+
+.nav-links li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.nav-links li:last-child {
+    border-bottom: none;
+}
+
+.nav-links a {
+    display: block;
+    padding: 12px 0;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s, padding-left 0.2s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+    padding-left: 5px;
+}
+
+/* --- Footer Bottom Credits --- */
+.footer-bottom {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e5e5e5;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: #888;
+    letter-spacing: 1px;
+}
+
+/* --- Floating WhatsApp Widget --- */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.chat-text {
+    background-color: #ffffff;
+    color: #333;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.whatsapp-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    box-shadow: 0 4px 12px rgba(4, 185, 74, 0.3);
+    transition: transform 0.3s;
+}
+
+.whatsapp-float:hover .whatsapp-icon {
+    transform: scale(1.08);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .info-card {
+        grid-row: span 1;
+    }
+}
+
+@media (max-width: 650px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .cta-card {
+        grid-column: span 1;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <footer class="footer-container">
+        <div class="footer-grid">
+            
+            <div class="card cta-card">
+                <div class="cta-content">
+                    <h2>Want us to build<br>something for you?</h2>
+                    <p>We are ready to bring your vision to life with precision fabrication and luxury finishes.</p>
+                    <a href="#" class="cta-link">START PROJECT</a>
+                </div>
+                <div class="arrow-circle">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+            </div>
+
+            <div class="card info-card">
+                <div class="brand-header">
+                    <div class="logo-circle">Ci</div>
+                </div>
+                
+                <div class="info-section">
+                    <h3>Visit Chetak Industries</h3>
+                    <p>Shree Ramji Baba Samadhi Road,<br>Narmadapuram (M.P.)</p>
+                </div>
+
+                <div class="info-section">
+                    <h3>Call Us</h3>
+                    <p class="phone-numbers">
+                        +91 98273 44919<br>
+                        +91 91117 33996
+                    </p>
+                </div>
+
+                <div class="map-box">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.123456789012!2d77.7180!3d22.7510!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCbDQ1JTAzLjYiTiA3N8KwNDMnMDQuOCJF!5e0!3m2!1sen!2sin!4v1625000000000!5m2!1sen!2sin" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="card social-card">
+                <span>Socialize</span>
+                <a href="#" class="instagram-icon-btn">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+
+            <div class="card nav-card">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Product Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 CHETAK INDUSTRIES</p>
+            <p>DESIGNED & DEVELOPED IN INDIA</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919827344919" class="whatsapp-float" target="_blank">
+        <span class="chat-text">Chat Now</span>
+        <div class="whatsapp-icon">
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
+    </a>
+      
+
+
+</body>
+</html>

@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chetak Industries</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+
+<style>
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@300;400;500;600&display=swap');
+/* Hero Section */
+
+.hero{
+    padding:80px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:90vh;
+}
+
+.hero-left{
+    width:50%;
+}
+
+.hero-est{
+    display:inline-block;
+    background:#f1ead8;
+    color:#c9a227;
+    padding:10px 20px;
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.hero-left h2{
+    font-size:85px;
+    line-height:1.1;
+    color:#1d2940;
+}
+
+.hero-gold{
+    color:#c9a227;
+    font-style:italic;
+}
+
+.hero-tagline{
+    margin-top:30px;
+    font-size:22px;
+    font-weight:600;
+    color:#1d2940;
+    letter-spacing:2px;
+}
+
+.hero-buttons{
+    margin-top:40px;
+    display:flex;
+    gap:20px;
+}
+
+.btn-dark{
+    background:#1d2940;
+    color:#fff;
+    text-decoration:none;
+    padding:18px 35px;
+    border-radius:8px;
+}
+
+.btn-light{
+    border:2px solid #ccc;
+    color:#1d2940;
+    text-decoration:none;
+    padding:18px 35px;
+    border-radius:8px;
+}
+
+.stats{
+    margin-top:40px;
+    display:flex;
+    gap:40px;
+    font-size:18px;
+}
+
+/* Right Images */
+
+.hero-right{
+    width:45%;
+    position:relative;
+}
+
+.main-img{
+    width:100%;
+    border-radius:40px;
+}
+
+.small-img{
+    width:55%;
+    position:absolute;
+    bottom:-50px;
+    left:-50px;
+    border-radius:30px;
+    border:8px solid white;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.experience{
+    position:absolute;
+    top:120px;
+    left:-80px;
+    background:white;
+    padding:20px 25px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.experience h4{
+    color:#888;
+}
+
+.experience h2{
+    color:#1d2940;
+    margin-top:5px;
+}
+
+@media(max-width:991px){
+
+.hero{
+    flex-direction:column;
+    gap:50px;
+}
+
+.hero-left,
+.hero-right{
+    width:100%;
+}
+
+.hero-left h2{
+    font-size:50px;
+}
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+}
+
+
+.services{
+    background:#f8f8f8;
+    padding:100px 0;
+}
+
+.title-area{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.title-area h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:65px;
+    color:#13233d;
+    font-weight:700;
+}
+
+.underline{
+    width:120px;
+    height:4px;
+    background:#c8a64d;
+    display:block;
+    margin:20px auto 30px;
+}
+
+.title-area p{
+    font-family:'Manrope',sans-serif;
+    font-size:24px;
+    color:#566273;
+    line-height:1.8;
+}
+
+.service-container{
+     width:90%;
+     margin:80px auto 0; 
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.card{
+    background:#fdfcf9;
+    border:1px solid #ececec;
+    border-radius:20px;
+    padding:60px 30px;
+    text-align:center;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+.icon-box{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:#f3ead0;
+    color:#b58b24;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:32px;
+}
+
+.card h3{
+    margin-top:35px;
+    font-size:42px;
+    color:#13233d;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.card p{
+    margin-top:20px;
+    color:#667085;
+    font-size:22px;
+    line-height:1.7;
+    font-family:'Manrope',sans-serif;
+}
+
+@media(max-width:992px){
+
+.service-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.title-area h2{
+    font-size:25px;
+}
+
+}
+
+@media(max-width:768px){
+
+.service-container{
+    grid-template-columns:1fr;
+}
+
+.title-area h2{
+    font-size:35px;
+}
+
+.title-area p{
+    font-size:18px;
+}
+
+.card h3{
+    font-size:30px;
+}
+
+}
+.portfolio{
+    max-width:1400px;
+    margin:auto;
+}
+
+.subtitle{
+    color:#b79a3f;
+    font-size:14px;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:10px;
+}
+
+.title{
+    font-size:52px;
+    font-weight:700;
+    color:#1d2433;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.card{
+   background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+ .card-image{
+    position:relative;
+    height:200px;
+}
+
+.card-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+} 
+
+.tag{
+     position:absolute;
+    top:15px; 
+    right:15px; 
+    background:#3557a8;
+    color:#fff;
+    padding:3px 10px;
+    border-radius:8px;
+    font-size:12px;
+    font-weight:600;
+    text-transform:uppercase;
+} 
+
+.card-content{
+    padding:15px;
+}
+
+.card-content h3{
+    font-size:32px;
+    margin-bottom:12px;
+    color:#2b2b2b;
+    font-family: Georgia, serif;
+}
+
+.card-content p{
+    color:#666;
+    line-height:1.6;
+    font-size:16px;
+}
+/* INTERIOR SECTION */
+
+.interior-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+     position:relative;
+    top:120px;
+    padding:10px;
+    background:#050505;
+}
+
+.interior-left{
+    flex:1;
+    max-width:600px;
+}
+
+.interior-brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#d4a63f;
+    font-size:14px;
+    letter-spacing:2px;
+    margin-bottom:25px;
+}
+
+.interior-brand::before{
+    content:'';
+    width:40px;
+    height:2px;
+    background:#d4a63f;
+}
+
+.interior-title{
+    font-family:'Playfair Display', serif;
+    font-size:72px;
+    line-height:1.05;
+    margin-bottom:25px;
+    color:#ffffff;
+}
+
+.interior-gold{
+    color:#d4a63f;
+}
+
+.interior-desc{
+    color:#d5d5d5;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+.interior-features{
+    display:flex;
+    gap:20px;
+    margin-bottom:40px;
+}
+
+.interior-card{
+    flex:1;
+    background:#111111;
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:18px;
+    padding:30px;
+}
+
+.interior-icon{
+    color:#d4a63f;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.interior-card h3{
+    font-size:26px;
+    margin-bottom:8px;
+    color:#ffffff;
+    font-family:'Playfair Display', serif;
+}
+
+.interior-card p{
+    color:#cfcfcf;
+}
+
+.interior-btn{
+    text-decoration:none;
+    color:#d4a63f;
+    font-weight:600;
+    letter-spacing:1px;
+    display:inline-block;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.interior-btn:hover{
+    color:#ffffff;
+}
+
+.interior-right{
+    flex:1;
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:20px;
+}
+
+.interior-big-image{
+    height:550px;
+}
+
+.interior-big-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:18px;
+}
+
+.interior-image-stack{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.interior-small-image{
+    height:265px;
+}
+
+.interior-small-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:18px;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .interior-section{
+        flex-direction:column;
+        padding:50px 20px;
+    }
+
+    .interior-title{
+        font-size:48px;
+    }
+
+    .interior-features{
+        flex-direction:column;
+    }
+
+    .interior-right{
+        width:100%;
+        grid-template-columns:1fr;
+    }
+
+    .interior-big-image{
+        height:400px;
+    }
+
+    .interior-small-image{
+        height:220px;
+    }
+}
+
+@media(max-width:576px){
+
+    .interior-title{
+        font-size:36px;
+    }
+
+    .interior-desc{
+        font-size:16px;
+    }
+
+    .interior-card{
+        padding:20px;
+    }
+}
+/* PROJECTS SECTION */
+
+.projects-section{
+    padding:100px 8%;
+    background:#f8f8f8;
+    position: relative;
+    top: 120px;
+}
+
+.projects-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.projects-heading p{
+    color:#c8a64d;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.projects-heading h2{
+    font-size:52px;
+    color:#13233d;
+    margin-top:10px;
+    font-family:'Playfair Display',serif;
+}
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.project-card{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.project-category{
+    display:inline-block;
+    margin:20px 20px 10px;
+    padding:6px 14px;
+    background:#c8a64d;
+    color:#fff;
+    font-size:12px;
+    border-radius:30px;
+    letter-spacing:1px;
+}
+
+.project-card h3{
+    padding:0 20px;
+    font-size:18px;
+    color:#13233d;
+    margin-bottom:10px;
+    font-family:'Playfair Display',serif;
+}
+
+.project-card p{
+    padding:0 20px 25px;
+    color:#666;
+    line-height:1.7;
+}
+.why-choose-section{
+    width:90%;
+    margin:80px auto;
+}
+
+.why-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.why-heading p{
+    color:#c8a537;
+    letter-spacing:3px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.why-heading h2{
+    font-size:60px;
+    color:#1c2235;
+    font-family:Georgia,serif;
+    margin-top:10px;
+}
+
+.why-line{
+    width:70px;
+    height:4px;
+    background:#c8a537;
+    margin:20px auto;
+    border-radius:10px;
+}
+
+.why-container{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.why-card{
+    flex:1;
+    min-width:280px;
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    display:flex;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.why-card:hover{
+    transform:translateY(-8px);
+}
+
+.why-icon{
+    width:70px;
+    background:#c8a537;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+}
+
+.why-content{
+    padding:30px 25px;
+}
+
+.why-content h3{
+    font-size:34px;
+    color:#222;
+    font-family:Georgia,serif;
+}
+
+.why-content span{
+    color:#c8a537;
+    font-weight:600;
+    font-size:14px;
+}
+
+.why-content p{
+    color:#666;
+    margin-top:12px;
+    line-height:1.7;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .why-heading h2{
+        font-size:40px;
+    }
+
+    .why-card{
+        flex-direction:column;
+    }
+
+    .why-icon{
+        width:100%;
+        height:80px;
+    }
+}
+
+</style>
+</head>
+<body>
+<div id="header"></div>
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => document.getElementById('header').innerHTML = data);
+</script>
+<section class="hero">
+    <div class="hero-left">
+
+        <span class="hero-est">● EST. 1958</span>
+
+        <h2>
+            Precision in
+            <span class="hero-gold">Metal.</span>
+            Luxury in Life.
+        </h2>
+
+        <p class="hero-tagline">
+            CREATIVITY . TRUST . STRENGTH
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#" class="btn-dark">Book Consultation →</a>
+            <a href="#" class="btn-light">View Catalog</a>
+        </div>
+
+        <div class="stats">
+            <span>✔ ISO 9001:2015</span>
+            <span>✔ 1000+ Clients</span>
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200"
+             class="main-img"
+             alt="Luxury Interior">
+
+        <div class="experience">
+            <h4>EXPERIENCE</h4>
+            <h2>65+ Years</h2>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800"
+             class="small-img"
+             alt="Dining Room">
+
+    </div>
+
+</section>
+<section class="services">
+
+    <div class="title-area">
+        <h2>Best fabrication in Narmadapuram</h2>
+        <span class="underline"></span>
+
+        <p>
+            With over 65 years of legacy, Chetak Industries combines
+            traditional craftsmanship with modern innovation.
+            From heavy industrial fabrication to luxury PVD interiors.
+        </p>
+    </div>
+
+    <div class="service-container">
+
+        <div class="card">
+            <div class="icon-box">
+                <i class="fas fa-warehouse"></i>
+            </div>
+
+            <h3>Heavy Fabrication</h3>
+
+            <p>
+                Warehouse sheds, MS structures &
+                industrial solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon-box">
+                <i class="fas fa-couch"></i>
+            </div>
+
+            <h3>Luxury Interiors</h3>
+
+            <p>
+                Gold PVD furniture, partitions &
+                aesthetic decor.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon-box">
+                <i class="fas fa-border-all"></i>
+            </div>
+
+            <h3>Fenestration</h3>
+
+            <p>
+                UPVC windows, Aluminium profiles &
+                Domal sections.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon-box">
+                <i class="fas fa-heart"></i>
+            </div>
+
+            <h3>Automation</h3>
+
+            <p>
+                RFID gates, motorized curtains &
+                remote shutters.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<section class="portfolio">
+    <div class="subtitle">OUR PORTFOLIO</div>
+    <h2 class="title">Crafted for Excellence</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-image">
+                <img src="images/gate.jpg" alt="Laser Cutting Gates">
+                <span class="tag">Gates</span>
+            </div>
+            <div class="card-content">
+                <h3>Laser-Cutting Gates</h3>
+                <p>
+                    Custom artistic designs in mild steel and stainless steel
+                    with premium finishing.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">
+                <img src="images/window.jpg" alt="UPVC & Aluminium">
+                <span class="tag">Windows</span>
+            </div>
+            <div class="card-content">
+                <h3>UPVC & Aluminium</h3>
+                <p>
+                    High-performance fenestration solutions for modern homes
+                    and offices.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">
+                <img src="images/glass.jpg" alt="Toughened Glass">
+                <span class="tag">Glass</span>
+            </div>
+            <div class="card-content">
+                <h3>Toughened Glass</h3>
+                <p>
+                    Structural glazing and railings for a crystal clear
+                    modern aesthetic.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="interior-section">
+
+<div class="interior-left">
+
+<div class="interior-brand">CHETAK INTERIOR</div>
+
+<h1 class="interior-title">
+The Art of <br>
+<span class="interior-gold">Luxury Living</span>
+</h1>
+
+<p class="interior-desc">
+Experience the elegance of PVD (Physical Vapor Deposition)
+technology. We specialize in durable Gold and Rose Gold finishes
+that transform furniture into art.
+</p>
+
+<div class="interior-features">
+
+<div class="interior-card">
+<div class="interior-icon">⌂</div>
+<h3>PVD Furniture</h3>
+<p>Durable & Scratch Resistant</p>
+</div>
+
+<div class="interior-card">
+<div class="interior-icon">💎</div>
+<h3>Gold Railings</h3>
+<p>Premium Aesthetic Finish</p>
+</div>
+
+</div>
+
+<a href="#" class="interior-btn">
+VIEW CATALOGUE →
+</a>
+
+</div>
+
+<div class="interior-right">
+
+<div class="interior-big-image">
+<img src="images/dinning.jpeg" alt="">
+</div>
+
+<div class="interior-image-stack">
+
+<div class="interior-small-image">
+<img src="images/balcony.jpeg" alt="">
+</div>
+
+<div class="interior-small-image">
+<img src="images/chair.jpeg" alt="">
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="projects-section">
+
+    <div class="projects-heading">
+        <p>OUR WORK</p>
+        <h2>Recent Projects</h2>
+    </div>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+
+            <img src="images/station.jpeg" alt="Railway Station">
+
+            <span class="project-category">
+                INFRASTRUCTURE
+            </span>
+
+            <h3>Narmadapuram Railway Station</h3>
+
+            <p>
+                Heavy fabrication of shed structures and roofing.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <img src="images/villa.jpeg" alt="Villa Estate">
+
+            <span class="project-category">
+                RESIDENTIAL
+            </span>
+
+            <h3>Private Villa Estate</h3>
+
+            <p>
+                Automated gates and custom PVD interior railings.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <img src="images/apartment.jpeg" alt="Apartments">
+
+            <span class="project-category">
+                COMMERCIAL
+            </span>
+
+            <h3>Skyline Apartments</h3>
+
+            <p>
+                Glass facade glazing and aluminium profile windows.
+            </p>
+
+        </div>
+        <div class="project-card">
+        <img src="images/harda_railway.jpeg" alt="Harda Railway Project">
+        <span class="project-category">GOVERNMENT</span>
+        <h3>Harda Railway Project</h3>
+        <p>Complete platform roofing and structural reinforcement.</p>
+    </div>
+
+    <div class="project-card">
+        <img src="images/gold-pva.jpeg" alt="Gold PVD Partitioning">
+        <span class="project-category">INTERIOR</span>
+        <h3>Gold PVD Partitioning</h3>
+        <p>Custom laser-cut stainless steel room dividers.</p>
+    </div>
+
+    <div class="project-card">
+        <img src="images/main-gate.jpeg" alt="Modern Main Gates">
+        <span class="project-category">EXTERIOR</span>
+        <h3>Modern Main Gates</h3>
+        <p>Automated sliding gates with wood-finish inserts.</p>
+    </div>
+
+
+    </div>
+
+</section>
+<section class="why-choose-section">
+
+    <div class="why-heading">
+        <p>THE CHETAK PROMISE</p>
+        <h2>Why Choose Us?</h2>
+        <div class="why-line"></div>
+    </div>
+
+    <div class="why-container">
+
+        <div class="why-card">
+
+            <div class="why-icon">
+                ↺
+            </div>
+
+            <div class="why-content">
+                <h3>65+ Years</h3>
+                <span>LEGACY</span>
+                <p>
+                    Three generations of mastery in metal fabrication and design.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="why-card">
+
+            <div class="why-icon">
+                🏅
+            </div>
+
+            <div class="why-content">
+                <h3>Premium Quality</h3>
+                <span>ISO 9001:2015</span>
+                <p>
+                    We use only high-grade materials for our products.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="why-card">
+
+            <div class="why-icon">
+                🛠️
+            </div>
+
+            <div class="why-content">
+                <h3>100% Custom</h3>
+                <span>DESIGN</span>
+                <p>
+                    Tailor-made solutions that fit your specific architectural needs.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="why-card">
+
+            <div class="why-icon">
+                🤝
+            </div>
+
+            <div class="why-content">
+                <h3>End-to-End</h3>
+                <span>SERVICE</span>
+                <p>
+                    From initial consultation to final installation and after-care.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+    </section>
+    <div id="footer"></div>
+<script>
+fetch('footer.html')
+  .then(response => response.text())
+  .then(data => document.getElementById('footer').innerHTML = data);
+</script>
+
+
+</body>
+</html>
